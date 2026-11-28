@@ -1,0 +1,9 @@
+# Gemini 4 Argon 风格视频引擎依赖
+# 安装：python3 -m pip install -r requirements.txt
+skia-python>=87
+numpy>=1.23
+scipy>=1.9
+edge-tts>=6.3          # tts.py 用 Python 库 + WordBoundary；只出静帧可不装
+
+# 外部二进制（系统安装并加入 PATH）：
+#   ffmpeg / ffprobe   —— 逐帧编码、拼接、混流、mp3→wav
