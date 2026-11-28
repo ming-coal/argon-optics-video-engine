@@ -9,7 +9,7 @@
 
 ![能力展示](docs/hero.png)
 
-**[交互式能力展示页](docs/showcase.html)**（克隆后本地打开；GitHub 网页只显示源码） —— 12 个镜头悬停即播、点击放大，
+**[在线能力展示页 →](https://ming-coal.github.io/argon-optics-video-engine/showcase.html)**（也可克隆后打开 `docs/showcase.html`） —— 12 个镜头悬停即播、点击放大，
 底部是标定过程从 FAIL 到 PASS 的连续 40s 时间轴。
 
 ---
